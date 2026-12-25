@@ -2,6 +2,8 @@
 
 An animated virtual desktop switcher for the KDE Plasma 6 panel.
 
+<img src="screenshots/PagerGlance.png" alt="PagerGlance screenshot" width="700">
+
 ## Features
 
 - Three styles: cards with window previews, dots, or labels
