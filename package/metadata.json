@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "NulaDev"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Animated virtual desktop pager with window previews, sliding highlight and lots of options",
+        "Icon": "user-desktop",
+        "Id": "local.pagerglance",
+        "License": "GPL-2.0-or-later",
+        "Name": "PagerGlance",
+        "Version": "1.0.10",
+        "FormFactors": [
+            "desktop",
+            "panel"
+        ],
+        "Website": "https://github.com/NulaDev/PagerGlance"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- Appearance -->
+    <entry name="style" type="Int"><default>0</default></entry>            <!-- 0 cards, 1 dots, 2 labels -->
+    <entry name="showLabels" type="Bool"><default>false</default></entry>
+    <entry name="labelMode" type="Int"><default>0</default></entry>        <!-- 0 number, 1 name -->
+    <entry name="labelPosition" type="Int"><default>0</default></entry>    <!-- 0 center, 1 corner -->
+    <entry name="showWindows" type="Bool"><default>true</default></entry>
+    <entry name="showIcons" type="Bool"><default>true</default></entry>
+    <entry name="iconScale" type="Int"><default>55</default></entry>
+    <entry name="showWindowCount" type="Bool"><default>false</default></entry>
+    <entry name="cornerRadius" type="Int"><default>3</default></entry>
+    <entry name="spacing" type="Int"><default>1</default></entry>
+    <entry name="bgOpacity" type="Int"><default>12</default></entry>
+    <entry name="backgroundMode" type="Int"><default>0</default></entry>   <!-- 0 none, 1 wallpaper, 2 custom -->
+    <entry name="customImage" type="String"><default></default></entry>
+    <entry name="imageOpacity" type="Int"><default>85</default></entry>
+    <entry name="dimInactive" type="Bool"><default>true</default></entry>
+    <entry name="useCustomAccent" type="Bool"><default>false</default></entry>
+    <entry name="accentColor" type="Color"><default>#3daee9</default></entry>
+    <entry name="activeStyle" type="Int"><default>0</default></entry>      <!-- 0 filled, 1 outline, 2 underline -->
+    <entry name="glow" type="Bool"><default>false</default></entry>
+    <entry name="dotSize" type="Int"><default>40</default></entry>
+    <entry name="dotStretch" type="Double"><default>2.6</default></entry>
+    <entry name="rowsMode" type="Int"><default>0</default></entry>         <!-- 0 follow KWin, 1 custom -->
+    <entry name="customRows" type="Int"><default>1</default></entry>
+    <entry name="showAddButton" type="Bool"><default>false</default></entry>
+
+    <!-- Behavior -->
+    <entry name="animationsEnabled" type="Bool"><default>true</default></entry>
+    <entry name="animationDuration" type="Int"><default>280</default></entry>
+    <entry name="highlightMotion" type="Int"><default>0</default></entry> <!-- 0 follow KWin, 1 slide, 2 fade, 3 instant -->
+    <entry name="animationStyle" type="Int"><default>1</default></entry>   <!-- 0 smooth, 1 liquid, 2 bouncy -->
+    <entry name="hoverZoom" type="Bool"><default>false</default></entry>
+    <entry name="wheelEnabled" type="Bool"><default>true</default></entry>
+    <entry name="wheelWrap" type="Int"><default>0</default></entry>        <!-- 0 follow system, 1 always, 2 never -->
+    <entry name="invertWheel" type="Bool"><default>false</default></entry>
+    <entry name="clickCurrentAction" type="Int"><default>1</default></entry>
+    <entry name="middleClickAction" type="Int"><default>2</default></entry>
+    <entry name="windowClickActivates" type="Bool"><default>true</default></entry>
+    <entry name="dragWindows" type="Bool"><default>true</default></entry>
+    <entry name="animateWindows" type="Bool"><default>true</default></entry>
+    <entry name="onlyCurrentScreen" type="Bool"><default>true</default></entry>
+    <entry name="showTooltip" type="Bool"><default>true</default></entry>
+  </group>
+</kcfg>
